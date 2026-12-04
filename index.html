@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coach Ahmed Bay – Marrakech | Kasbah Combat Academy</title>
+<meta name="description" content="Coach Ahmed Bay: Boxing, Muay Thai, MMA and Brazilian Jiu-Jitsu in Marrakech. Moroccan kickboxing champion, African BJJ champion & Secretary General of Marrakech-Safi Regional MMA League.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF8F4;--surface:#FFFFFF;--text:#1B1A17;--muted:#5E5A50;--line:#E4DED2;
+  --accent:#C1272D;--accent-text:#A11F25;--gold:#8A6508;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F0E0C;--surface:#1A1815;--text:#F3EFE6;--muted:#B5AFA2;--line:#2E2A24;--accent-text:#FF7378;--gold:#E3B341
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F0E0C;--surface:#1A1815;--text:#F3EFE6;--muted:#B5AFA2;--line:#2E2A24;--accent-text:#FF7378;--gold:#E3B341
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(68px + env(safe-area-inset-top,0px))}
+body{margin:0;font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .25s,color .25s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* Header & Navigation */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font-weight:800;font-size:1.1rem;letter-spacing:.02em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:6px}
+.brand span{color:var(--accent-text)}
+nav{display:flex;align-items:center;gap:18px}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;transition:color .2s}
+nav a:hover{color:var(--text)}
+.nav-controls{display:flex;align-items:center;gap:8px}
+.ctrl-btn{font:inherit;font-weight:700;font-size:.85rem;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;transition:border-color .2s}
+.ctrl-btn:hover{border-color:var(--accent-text)}
+
+/* Hero Section - ضع صورة الخلفية باسم hero.jpg في نفس المجلد */
+.hero{
+  background:linear-gradient(135deg,rgba(21,19,15,.72) 0%,rgba(58,13,16,.78) 100%),url('hero.jpg') center 45%/cover no-repeat;
+  background-color:#15130F;
+  color:#fff;padding:110px 0 105px;position:relative
+}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:5px;background:linear-gradient(90deg,#C1272D 0 50%,#006233 50% 100%)}
+.eyebrow{display:inline-block;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#F2C9CB;margin-bottom:12px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.hero h1{font-size:clamp(2.3rem,7vw,4.3rem);line-height:1.08;margin:0 0 14px;font-weight:800;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.hero .kinds{font-weight:700;font-size:1.1rem;color:#F3EFE6;margin:0 0 14px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.hero p.lead{max-width:620px;font-size:1.06rem;color:#F3EFE6;margin:0 0 30px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 26px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:all .2s}
+.btn.p{background:#C1272D;color:#fff}
+.btn.p:hover{background:#A11F25;transform:translateY(-1px)}
+.btn.g{border-color:#A8A295;color:#fff}
+.btn.g:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+/* Stats Bar */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:var(--surface);border-radius:10px;margin-top:-34px;position:relative;z-index:2;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.stat{padding:20px 14px;text-align:center}
+.stat+.stat{border-inline-start:1px solid var(--line)}
+.stat b{display:block;font-size:1.35rem;line-height:1.25;color:var(--gold);font-weight:800}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* Sections & Cards */
+section{padding:72px 0 8px}
+.tag{font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-text)}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:6px 0 10px;line-height:1.2;font-weight:800}
+.sub{color:var(--muted);max-width:620px;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;transition:transform .2s,border-color .2s}
+.card:hover{border-color:var(--gold)}
+.card .n{font-weight:800;font-size:.9rem;color:var(--accent-text);letter-spacing:.1em}
+.card h3{margin:6px 0 6px;font-size:1.15rem;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.ph{display:inline-block;margin-top:12px;font-size:.82rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 10px}
+
+/* About Section */
+.about{display:grid;grid-template-columns:220px 1.15fr 1fr;gap:28px;align-items:start}
+.about p{margin:0 0 14px;color:var(--muted)}
+.coach-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.creds{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.creds li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-weight:600;font-size:.95rem}
+
+/* Reviews Section */
+.review-hidden{display:none}
+.reviews-expanded .review-hidden{display:block}
+.more-wrap{text-align:center;margin-top:26px}
+.btn-outline{background:var(--surface);color:var(--text);border:1px solid var(--line);padding:10px 24px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
+.btn-outline:hover{border-color:var(--accent-text);color:var(--accent-text)}
+
+/* CTA & Contact */
+.cta{margin:72px 0 0;background:linear-gradient(135deg,#15130F 0%,#3A0D10 100%);color:#fff;padding:56px 0;text-align:center}
+.cta h2{margin-top:0}
+.cta p{color:#E4DED2;max-width:520px;margin:0 auto 24px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:8px}
+.contact .card h3{font-size:.95rem;color:var(--muted);font-weight:600;margin-top:0}
+.contact .card div{font-weight:700}
+footer{padding:28px 0 36px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:48px;text-align:center}
+
+@media (max-width:820px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){border-inline-start:none}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+  .about{grid-template-columns:1fr!important}
+  .about>div:first-child{max-width:180px}
+}
+@media (max-width:640px){
+  nav a{display:none}
+  .hero{padding:64px 0 76px}
+  .stat b{font-size:1.15rem}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+  <a class="brand" href="#top"><span>●</span> <b>Coach Ahmed Bay</b></a>
+  <nav>
+    <a href="#disciplines" data-ar="التخصصات">Disciplines</a>
+    <a href="#about" data-ar="المدرب">Coach</a>
+    <a href="#reviews" data-ar="الآراء">Reviews</a>
+    <a href="#contact" data-ar="تواصل">Contact</a>
+    <div class="nav-controls">
+      <button id="themeBtn" class="ctrl-btn" type="button" aria-label="Toggle Theme">🌓</button>
+      <button id="lang" class="ctrl-btn" type="button" aria-label="Language">العربية</button>
+    </div>
+  </nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow" data-ar="أكاديمية القصبة للقتال · مراكش">Kasbah Combat Academy · Marrakech</span>
+    <h1>Coach Ahmed Bay</h1>
+    <p class="kinds" data-ar="الملاكمة · الملاكمة التايلاندية · MMA · الجوجيتسو البرازيلي">Boxing · Muay Thai · MMA · Brazilian Jiu-Jitsu</p>
+    <p class="lead" data-ar="تدرّب مع Coach Ahmed Bay: بطل المغرب في الكيك بوكسينغ، بطل إفريقيا في الجوجيتسو البرازيلي، والكاتب العام لعصبة جهة مراكش-أسفي لفنون القتال المختلطة. جميع المستويات والفئات.">Train with Coach Ahmed Bay: Moroccan Kickboxing Champion, African Brazilian Jiu-Jitsu Champion, and Secretary General of the Marrakech-Safi Regional MMA League. All levels and ages.</p>
+    <div class="btns">
+      <a class="btn p wa-link" href="https://wa.me/212618198008?text=Hello%20Coach%20Ahmed%20Bay%2C%20I%20would%20like%20to%20book%20a%20trial%20training%20session%20in%20Marrakech." target="_blank" rel="noopener" data-ar="احجز حصة تجريبية">Book a trial class</a>
+      <a class="btn g" href="#disciplines" data-ar="اكتشف التخصصات">Explore disciplines</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b data-ar="بطل المغرب">Moroccan Champion</b><span data-ar="الكيك بوكسينغ">Kickboxing</span></div>
+    <div class="stat"><b data-ar="بطل إفريقيا">African Champion</b><span data-ar="الجوجيتسو البرازيلي">Brazilian Jiu-Jitsu</span></div>
+    <div class="stat"><b data-ar="كاتب عام العصبة">League Sec. General</b><span data-ar="فنون القتال المختلطة - مراكش آسفي">Regional MMA League</span></div>
+    <div class="stat"><b>5★</b><span data-ar="تقييمات Google و Airbnb">Google &amp; Airbnb Reviews</span></div>
+  </div>
+</div>
+
+<section id="disciplines">
+  <div class="wrap">
+    <span class="tag" data-ar="التخصصات">Disciplines</span>
+    <h2 data-ar="تكوين كامل لكل المستويات">Complete training for every level</h2>
+    <p class="sub" data-ar="من الحصة الأولى إلى المنافسة، برامج تطوّر التقنية واللياقة والانضباط الذهني.">From the first session to competition, programs that build technique, fitness and mental discipline.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3 data-ar="الملاكمة الإنجليزية">English Boxing</h3><p data-ar="التقنية وحركة القدمين واللياقة، من المبتدئ إلى المنافس.">Technique, footwork and conditioning, from beginner to competitor.</p></div>
+      <div class="card"><span class="n">02</span><h3 data-ar="الملاكمة التايلاندية (Muay Thai)">Muay Thai (Thai Boxing)</h3><p data-ar="فن الأطراف الثمانية: ضربات اليدين والمرفقين والركبتين والساقين.">The art of eight limbs: strikes with fists, elbows, knees and shins.</p></div>
+      <div class="card"><span class="n">03</span><h3 data-ar="فنون القتال المختلطة (MMA)">Mixed Martial Arts (MMA)</h3><p data-ar="الضرب والمصارعة والقتال الأرضي في برنامج تدريبي متكامل.">Striking, wrestling and ground fighting in one complete program.</p></div>
+      <div class="card"><span class="n">04</span><h3 data-ar="الجوجيتسو البرازيلي (BJJ)">Brazilian Jiu-Jitsu (BJJ)</h3><p data-ar="تقنيات القتال الأرضي والسيطرة مع بطل إفريقي.">Ground technique and leverage, taught by an African champion.</p></div>
+      <div class="card"><span class="n">05</span><h3 data-ar="اللياقة والإعداد البدني">Fitness &amp; Physical Preparation</h3><p data-ar="القوة والتحمل واللياقة البدنية للرياضيين والهواة.">Strength, endurance and athletic conditioning.</p></div>
+      <div class="card"><span class="n">06</span><h3 data-ar="كمال الأجسام">Bodybuilding</h3><p data-ar="برامج منظمة لبناء الكتلة العضلية وتناسق الجسم.">Structured programs for building muscle and strength.</p></div>
+      <div class="card"><span class="n">07</span><h3 data-ar="التدريب الدامج">Inclusive Training</h3><p data-ar="حصص مكيّفة للأشخاص في وضعية إعاقة.">Adapted sessions for people with disabilities.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag" data-ar="من ندرّب">Who we train</span>
+    <h2 data-ar="حصص حسب هدفك">Sessions built around your goal</h2>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3 data-ar="الأطفال والشباب">Kids &amp; Youth</h3><p data-ar="بداية آمنة ومنضبطة في رياضات القتال وبناء الثقة بالنفس.">A safe, disciplined start in combat sports and confidence building.</p><span class="ph" data-ar="بالحجز المسبق">By booking</span></div>
+      <div class="card"><h3 data-ar="الكبار">Adults</h3><p data-ar="حصص لكل مستوى، من اللياقة والدفاع عن النفس إلى المنافسة.">Classes for every level, from fitness and self-defense to competition.</p><span class="ph" data-ar="بالحجز المسبق">By booking</span></div>
+      <div class="card"><h3 data-ar="حصص خاصة (1-on-1)">Private Coaching</h3><p data-ar="حصص فردية مبنية على أهدافك في النادي أو في مكان إقامتك.">One-to-one sessions built around your goals at the gym or your villa.</p><span class="ph" data-ar="بالحجز المسبق">By booking</span></div>
+      <div class="card"><h3 data-ar="زوار مراكش">Visitors in Marrakech</h3><p data-ar="تجربة رياضية قتالية أصيلة للزوار والسياح، بتقييم 5 نجوم على Airbnb Experiences.">An authentic combat sports experience for travelers, rated 5 stars on Airbnb Experiences.</p><span class="ph" data-ar="متاح طوال الأسبوع">Available daily</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <!-- ضع صورتك الشخصية باسم coach.jpg في نفس المجلد -->
+      <img src="coach.jpg" alt="Coach Ahmed Bay" class="coach-img" onerror="this.style.display='none'">
+    </div>
+    <div>
+      <span class="tag" data-ar="المدرب">The Coach</span>
+      <h2>Coach Ahmed Bay</h2>
+      <p data-ar="مؤسس ورئيس جمعية أكاديمية القصبة للقتال (Kasbah Combat Academy) بمراكش، والكاتب العام لعصبة جهة مراكش-أسفي لفنون القتال المختلطة. بطل المغرب في الكيك بوكسينغ وبطل إفريقيا في الجوجيتسو البرازيلي.">Founder of Kasbah Combat Academy in Marrakech and Secretary General of the Marrakech-Safi Regional MMA League. Moroccan kickboxing champion and African Brazilian Jiu-Jitsu champion.</p>
+      <p data-ar="يؤطر مختلف الفئات من الأطفال والشباب إلى الكبار والمحترفين، ويقدّم حصصاً خاصة وحصصاً دامجة للأشخاص في وضعية إعاقة.">He trains all categories from children and youth to adults and competitors, offering private coaching and inclusive sessions for people with disabilities.</p>
+    </div>
+    <ul class="creds">
+      <li data-ar="بطل المغرب في الكيك بوكسينغ">Moroccan National Champion in Kickboxing</li>
+      <li data-ar="بطل إفريقيا في الجوجيتسو البرازيلي (BJJ)">African Champion in Brazilian Jiu-Jitsu (BJJ)</li>
+      <li data-ar="الكاتب العام لعصبة جهة مراكش-أسفي لفنون القتال المختلطة">Secretary General · Marrakech-Safi Regional MMA League</li>
+      <li data-ar="رئيس ومؤسس أكاديمية القصبة للقتال">Founder &amp; President · Kasbah Combat Academy</li>
+      <li data-ar="مدرب معتمد في الإعداد البدني والتدريب الدامج">Certified Fitness &amp; Inclusive Training Coach</li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <span class="tag" data-ar="آراء المتدربين">Reviews</span>
+    <h2 data-ar="ماذا يقول المتدربون والزوار">What trainees &amp; visitors say</h2>
+    <div id="reviewsGrid" class="grid" style="margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      
+      <!-- 6 تقييمات رئيسية ظاهرة -->
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p lang="fr" dir="ltr" style="color:var(--text);font-size:1.02rem;margin:10px 0">“Cela fait 2 ans que nous faisons appel aux services d’Ahmed en boxe thaï et JJB, et je le recommande à 100 % ! C’est un coach expérimenté, pédagogue et très motivant.”</p>
+        <p data-ar="ترجمة: «نتعامل مع أحمد منذ سنتين في الملاكمة التايلاندية والجوجيتسو البرازيلي، وأنصح به بنسبة 100%! مدرب ذو خبرة، بيداغوجي ومحفّز جداً.»" style="font-size:.9rem">Translation: “We have been using Ahmed’s services for 2 years in Muay Thai and BJJ, and I recommend him 100%! Experienced, pedagogical and very motivating.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Linda A. · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«على الأرجح أفضل مدرب في مراكش. أتدرب معه منذ أكثر من 3 سنوات؛ ساعدني على إنقاص وزني وزيادة كتلتي العضلية وتحمّلي دون أي إصابة. شخص جاد ومنضبط في المواعيد.»">“Probably the best coach in Marrakech. I have been working out with him for more than 3 years now. Coach Ahmed helped me drop my weight, increase my muscle mass and my stamina without injury. A serious and punctual person.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Saad El Mansouri · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«قضينا حصة MMA رائعة في مراكش مع أحمد! جعل التجربة ممتعة للجميع مهما كان مستواهم. أنصح بهذه التجربة بشدة لكل من يزور مراكش.»">“We had an amazing MMA session in Marrakech with Ahmed! He made the experience enjoyable for everyone regardless of ability. Highly recommend to anyone visiting Marrakech.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Raiqa · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p lang="no" dir="ltr" style="color:var(--text);font-size:1.02rem;margin:10px 0">“Veldig gøy boksetime, vi var en gruppe på 7stk! Anbefales!”</p>
+        <p data-ar="ترجمة: «حصة ملاكمة ممتعة جداً، كنا مجموعة من 7 أشخاص! أنصح بها بشدة!»" style="font-size:.9rem">Translation: “Very fun boxing class, we were a group of 7! Recommended!”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Maria · <span data-ar="أوسلو، النرويج">Oslo, Norway</span></span>
+      </div>
+
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«مدرب رياضي محترم جداً وذو كفاءة عالية في اللياقة البدنية والكيك بوكسينغ والملاكمة ومختلف رياضات القتال. يجمع بين المعرفة الرياضية والانضباط وحسن التعامل والتحفيز المستمر.»">“A highly respected and skilled sports coach in fitness, kickboxing, boxing and combat sports. Combines sports knowledge, discipline, excellent people skills and constant motivation.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Amine Ouazir · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«أفضل تدريب حصلت عليه خلال العطلة. Coach Ahmed يعرف كيف يفرض الانضباط ويقدم لك تمريناً رائعاً. أراك قريباً عند زيارتي القادمة لمراكش.»">“Best training ever had on vacation. Coach Ahmed knows how to discipline you and provide you with an amazing workout. See you soon when I visit Marrakech again.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Adam Adlouni · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <!-- تقييمات إضافية تظهر عند الضغط على زر عرض المزيد -->
+      <div class="card review-hidden">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p lang="fr" dir="ltr" style="color:var(--text);font-size:1.02rem;margin:10px 0">“Le meilleur entraîneur d'exercices de combat et un frère de tous les étudiants. Je suis fier de toi.”</p>
+        <p data-ar="ترجمة: «أفضل مدرب في تمارين القتال وأخ لكل الطلبة. أنا فخور بك.»" style="font-size:.9rem">Translation: “The best combat-training coach and a brother to all the students. I'm proud of you.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Akrout Yahya · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card review-hidden">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«Ahmad Bay هو مدربي في MMA، مرشد ونموذج استثنائي. بفضل نصائحه تحسنت تقنياتي القتالية واكتسبت ثقة أكبر وطورت عقلية فولاذية.»">“Ahmad Bay is my MMA coach, an exceptional mentor and role model. Thanks to his advice, I've improved my fighting technique and developed a mind of steel.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Salah · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+      <div class="card review-hidden">
+        <div style="color:var(--gold);font-weight:800;letter-spacing:.15em">★★★★★</div>
+        <p style="color:var(--text);font-size:1.02rem;margin:10px 0" data-ar="«مدرب محترف ومتمكن في عدة رياضات، يشرح التقنيات بدقة ويصحح الأخطاء باهتمام، مع حرص واضح على الانضباط والسلامة.»">“A professional and skilled coach in several sports, who explains techniques precisely and corrects mistakes with care, with a clear focus on discipline and safety.”</p>
+        <span style="font-weight:700;display:block;margin-top:8px">Elghamraoui Haytam · <span data-ar="تقييم على Google">Google review</span></span>
+      </div>
+
+    </div>
+    <div class="more-wrap">
+      <button id="moreReviewsBtn" class="btn-outline" type="button" data-ar="عرض المزيد من الآراء">Show more reviews</button>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2 data-ar="مستعد لدخول الحلبة؟">Ready to step on the mat?</h2>
+    <p data-ar="تدرّب مع Coach Ahmed Bay بمراكش. احجز حصتك التجريبية الآن.">Train with Coach Ahmed Bay in Marrakech. Book your trial class today.</p>
+    <a class="btn p wa-link" href="https://wa.me/212618198008?text=Hello%20Coach%20Ahmed%20Bay%2C%20I%20would%20like%20to%20book%20a%20trial%20training%20session%20in%20Marrakech." target="_blank" rel="noopener" data-ar="راسلنا على واتساب">Message us on WhatsApp</a>
+  </div>
+</div>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="tag" data-ar="تواصل">Contact</span>
+    <h2 data-ar="كيف تجدنا">How to reach us</h2>
+    <div class="contact">
+      <div class="card"><h3 data-ar="المقر والموقع">Location</h3><div data-ar="المشور القصبة، مراكش، المغرب">Mechouar Kasbah, Marrakech, Morocco</div></div>
+      <div class="card"><h3>WhatsApp</h3><div><a class="wa-link" href="https://wa.me/212618198008?text=Hello%20Coach%20Ahmed%20Bay%2C%20I%20would%20like%20to%20book%20a%20trial%20training%20session%20in%20Marrakech." target="_blank" rel="noopener" dir="ltr" style="color:var(--accent-text);text-decoration:none">+212 618 19 80 08</a></div></div>
+      <div class="card"><h3>Instagram</h3><div><a href="https://www.instagram.com/coach.ahmed.bay" target="_blank" rel="noopener" dir="ltr" style="color:var(--accent-text);text-decoration:none">@coach.ahmed.bay</a></div></div>
+      <div class="card"><h3 data-ar="الحصص">Sessions</h3><div data-ar="بالحجز المسبق (فردي أو جماعي)">By booking (Private &amp; Group)</div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Coach Ahmed Bay · Kasbah Combat Academy · <span data-ar="مراكش">Marrakech</span></div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement,
+      langBtn = document.getElementById('lang'),
+      themeBtn = document.getElementById('themeBtn'),
+      moreBtn = document.getElementById('moreReviewsBtn'),
+      reviewsGrid = document.getElementById('reviewsGrid'),
+      waLinks = document.querySelectorAll('.wa-link'),
+      els = document.querySelectorAll('[data-ar]');
+
+  els.forEach(function(e){ e.setAttribute('data-en', e.innerHTML); });
+
+  var expanded = false;
+  function updateMoreBtn(l){
+    if(!moreBtn) return;
+    if(l === 'ar'){
+      moreBtn.textContent = expanded ? 'إخفاء الآراء الإضافية' : 'عرض المزيد من الآراء';
+    } else {
+      moreBtn.textContent = expanded ? 'Show fewer reviews' : 'Show more reviews';
+    }
+  }
+
+  function applyLang(l){
+    root.lang = l;
+    root.dir = l === 'ar' ? 'rtl' : 'ltr';
+    els.forEach(function(e){
+      if(e.id !== 'moreReviewsBtn') e.innerHTML = e.getAttribute('data-' + l);
+    });
+    updateMoreBtn(l);
+    document.title = l === 'ar' ? 'Coach Ahmed Bay – مراكش | أكاديمية القصبة للقتال' : 'Coach Ahmed Bay – Marrakech | Kasbah Combat Academy';
+    langBtn.textContent = l === 'ar' ? 'EN' : 'العربية';
+
+    var msg = l === 'ar'
+      ? 'السلام عليكم كوتش أحمد، بغيت نحجز حصة تدريبية فـ مراكش.'
+      : 'Hello Coach Ahmed Bay, I would like to book a training session in Marrakech.';
+    var waUrl = 'https://wa.me/212618198008?text=' + encodeURIComponent(msg);
+    waLinks.forEach(function(a){ a.href = waUrl; });
+  }
+
+  var cur = ((navigator.language || 'en').toLowerCase().indexOf('ar') === 0) ? 'ar' : 'en';
+  langBtn.addEventListener('click', function(){
+    cur = cur === 'ar' ? 'en' : 'ar';
+    applyLang(cur);
+  });
+
+  if(moreBtn && reviewsGrid){
+    moreBtn.addEventListener('click', function(){
+      expanded = !expanded;
+      reviewsGrid.classList.toggle('reviews-expanded', expanded);
+      updateMoreBtn(cur);
+    });
+  }
+
+  if(themeBtn){
+    themeBtn.addEventListener('click', function(){
+      var currentTheme = root.getAttribute('data-theme');
+      var isDark = currentTheme === 'dark' || (!currentTheme && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    });
+  }
+
+  applyLang(cur);
+})();
+</script>
+</body>
+</html>
